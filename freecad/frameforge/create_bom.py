@@ -33,6 +33,31 @@ def _density_kg_mm3(obj):
         return None
 
 
+def _own_axes_box(shape):
+    """Bounding box of a shape in its own axes, so a plate placed at an angle still reads as L x W x T.
+
+    The axes come from the largest flat face (its normal is the thickness) and that face's longest
+    straight edge (the length). A shape with no flat face keeps the document's axes."""
+
+    planes = [f for f in shape.Faces if isinstance(f.Surface, Part.Plane)]
+    if not planes:
+        return shape.BoundBox
+    face = max(planes, key=lambda f: f.Area)
+    n = face.normalAt(*face.Surface.parameter(face.CenterOfMass))
+    lines = [e for e in face.Edges if isinstance(e.Curve, Part.Line)]
+    if not lines:
+        return shape.BoundBox
+    edge = max(lines, key=lambda e: e.Length)
+    u = edge.Vertexes[-1].Point - edge.Vertexes[0].Point
+    u.normalize()
+    n.normalize()
+    v = n.cross(u)
+    m = FreeCAD.Matrix(u.x, u.y, u.z, 0, v.x, v.y, v.z, 0, n.x, n.y, n.z, 0, 0, 0, 0, 1)
+    local = shape.copy()
+    local.transformShape(m, False, False)
+    return local.BoundBox
+
+
 def part_size_and_mass(obj):
     """Size (bounding box, largest first, 'L x W x T' in mm) and mass in kg of a part, body or link.
 
@@ -42,7 +67,7 @@ def part_size_and_mass(obj):
     shape = getattr(target, "Shape", None)
     if shape is None or shape.isNull() or shape.Volume <= 0:
         return "", None
-    bb = shape.BoundBox
+    bb = _own_axes_box(shape)
     dims = sorted((bb.XLength, bb.YLength, bb.ZLength), reverse=True)
     size = " x ".join(f"{d:.1f}".rstrip("0").rstrip(".") for d in dims)
     density = _density_kg_mm3(target)
