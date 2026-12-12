@@ -37,6 +37,28 @@ FLANGE_ANGLES = {
     "IPN": 8,
 }
 
+
+# Families named for a standard's designation (e.g. "UB", "SHS C350L0" in steel_asnzs.json) draw with the
+# geometry of an existing family: the first word picks it. Unknown names map to themselves.
+SHAPE_ALIASES = {
+    "UB": "IPE",
+    "UC": "IPE",
+    "PFC": "UPE",
+    "EA": "Equal Leg Angles",
+    "UA": "Unequal Leg Angles",
+    "SHS": "Square Hollow",
+    "RHS": "Rectangular Hollow",
+    "CHS": "Pipe",
+}
+
+
+def shape_of(family):
+    """The geometry family a profile family draws with."""
+    if family in SHAPE_ALIASES:
+        return SHAPE_ALIASES[family]
+    first = family.split(" ", 1)[0] if family else family
+    return SHAPE_ALIASES.get(first, family)
+
 # Global variable for a 3D float vector (used in Profile class)
 vec = App.Base.Vector
 
@@ -438,7 +460,7 @@ class Profile:
         w = -W * ax / 2
         h = -H * ay / 2
 
-        if obj.Family == "Equal Leg Angles" or obj.Family == "Unequal Leg Angles":
+        if shape_of(obj.Family) == "Equal Leg Angles" or shape_of(obj.Family) == "Unequal Leg Angles":
             if obj.MakeFillet == False:
                 p1 = vec(0 + w, 0 + h, 0)
                 p2 = vec(0 + w, H + h, 0)
@@ -476,23 +498,24 @@ class Profile:
                 L4 = Part.makeLine(p6, p7)
                 L5 = Part.makeLine(p8, p9)
                 L6 = Part.makeLine(p9, p1)
-                A1 = Part.makeCircle(r, c1, d, 0, 90)
+                # A toe radius of 0 (AS/NZS tables give none) leaves a sharp toe: no arc.
+                A1 = Part.makeCircle(r, c1, d, 0, 90) if r > 0 else None
                 A2 = Part.makeCircle(R, c2, d, 180, 270)
-                A3 = Part.makeCircle(r, c3, d, 0, 90)
+                A3 = Part.makeCircle(r, c3, d, 0, 90) if r > 0 else None
 
-                wire1 = Part.Wire([L1, L2, A1, L3, A2, L4, A3, L5, L6])
+                wire1 = Part.Wire([e for e in (L1, L2, A1, L3, A2, L4, A3, L5, L6) if e is not None])
 
             p = Part.Face(wire1)
 
         if (
-            obj.Family == "Flat Sections"
-            or obj.Family == "Square"
-            or obj.Family == "Square Hollow"
-            or obj.Family == "Rectangular Hollow"
+            shape_of(obj.Family) == "Flat Sections"
+            or shape_of(obj.Family) == "Square"
+            or shape_of(obj.Family) == "Square Hollow"
+            or shape_of(obj.Family) == "Rectangular Hollow"
         ):
             wire1 = wire2 = 0
 
-            if obj.Family == "Square" or obj.Family == "Flat Sections":
+            if shape_of(obj.Family) == "Square" or shape_of(obj.Family) == "Flat Sections":
                 p1 = vec(0 + w, 0 + h, 0)
                 p2 = vec(0 + w, H + h, 0)
                 p3 = vec(W + w, H + h, 0)
@@ -503,7 +526,7 @@ class Profile:
                 L4 = Part.makeLine(p4, p1)
                 wire1 = Part.Wire([L1, L2, L3, L4])
 
-            if obj.MakeFillet == False and (obj.Family == "Square Hollow" or obj.Family == "Rectangular Hollow"):
+            if obj.MakeFillet == False and (shape_of(obj.Family) == "Square Hollow" or shape_of(obj.Family) == "Rectangular Hollow"):
                 p1 = vec(0 + w, 0 + h, 0)
                 p2 = vec(0 + w, H + h, 0)
                 p3 = vec(W + w, H + h, 0)
@@ -525,7 +548,7 @@ class Profile:
                 wire1 = Part.Wire([L1, L2, L3, L4])
                 wire2 = Part.Wire([L5, L6, L7, L8])
 
-            if obj.MakeFillet == True and (obj.Family == "Square Hollow" or obj.Family == "Rectangular Hollow"):
+            if obj.MakeFillet == True and (shape_of(obj.Family) == "Square Hollow" or shape_of(obj.Family) == "Rectangular Hollow"):
                 p1 = vec(0 + w, 0 + R + h, 0)
                 p2 = vec(0 + w, H - R + h, 0)
                 p3 = vec(R + w, H + h, 0)
@@ -583,11 +606,11 @@ class Profile:
             else:
                 p = Part.Face(wire1)
 
-        if obj.Family == "UPE" or obj.Family == "UPN":
+        if shape_of(obj.Family) == "UPE" or shape_of(obj.Family) == "UPN":
             if obj.MakeFillet == False:  # UPE ou UPN sans arrondis
 
                 Yd = 0
-                if obj.Family == "UPN":
+                if shape_of(obj.Family) == "UPN":
                     Yd = (W / 4) * math.tan(math.pi * FLANGE_ANGLES["UPN"] / 180)
 
                 p1 = vec(w, h, 0)
@@ -610,7 +633,7 @@ class Profile:
 
                 wire1 = Part.Wire([L1, L2, L3, L4, L5, L6, L7, L8])
 
-            if obj.MakeFillet == True and obj.Family == "UPE":  # UPE avec arrondis
+            if obj.MakeFillet == True and shape_of(obj.Family) == "UPE":  # UPE avec arrondis
 
                 p1 = vec(w, h, 0)
                 p2 = vec(w, H + h, 0)
@@ -639,14 +662,15 @@ class Profile:
                 L7 = Part.makeLine(p10, p11)
                 L8 = Part.makeLine(p12, p1)
 
-                A1 = Part.makeCircle(r, C1, d, 270, 0)
+                # A toe radius of 0 (AS/NZS PFC tables give none) leaves a sharp toe: no arc.
+                A1 = Part.makeCircle(r, C1, d, 270, 0) if r > 0 else None
                 A2 = Part.makeCircle(R, C2, d, 90, 180)
                 A3 = Part.makeCircle(R, C3, d, 0, 90)
-                A4 = Part.makeCircle(r, C4, d, 180, 270)
+                A4 = Part.makeCircle(r, C4, d, 180, 270) if r > 0 else None
 
-                wire1 = Part.Wire([L1, L2, L3, L4, A4, L5, A3, L6, A2, L7, A1, L8])
+                wire1 = Part.Wire([e for e in (L1, L2, L3, L4, A4, L5, A3, L6, A2, L7, A1, L8) if e is not None])
 
-            if obj.MakeFillet == True and obj.Family == "UPN":  # UPN avec arrondis
+            if obj.MakeFillet == True and shape_of(obj.Family) == "UPN":  # UPN avec arrondis
                 angarc = FLANGE_ANGLES["UPN"]
                 angrad = math.pi * angarc / 180
                 sina = math.sin(angrad)
@@ -727,17 +751,17 @@ class Profile:
             p = Part.Face(wire1)
 
         if (
-            obj.Family == "IPE"
-            or obj.Family == "IPN"
-            or obj.Family == "HEA"
-            or obj.Family == "HEB"
-            or obj.Family == "HEM"
+            shape_of(obj.Family) == "IPE"
+            or shape_of(obj.Family) == "IPN"
+            or shape_of(obj.Family) == "HEA"
+            or shape_of(obj.Family) == "HEB"
+            or shape_of(obj.Family) == "HEM"
         ):
             XA1 = W / 2 - TW / 2  # face gauche du web
             XA2 = W / 2 + TW / 2  # face droite du web
             if obj.MakeFillet == False:  # IPE ou IPN sans arrondis
                 Yd = 0
-                if obj.Family == "IPN":
+                if shape_of(obj.Family) == "IPN":
                     Yd = (W / 4) * math.tan(math.pi * FLANGE_ANGLES[obj.Family] / 180)
 
                 p1 = vec(0 + w, 0 + h, 0)
@@ -768,7 +792,7 @@ class Profile:
 
                 wire1 = Part.Wire([L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12])
 
-            if obj.MakeFillet == True and obj.Family == "IPE":  # IPE avec arrondis
+            if obj.MakeFillet == True and shape_of(obj.Family) == "IPE":  # IPE avec arrondis
                 p1 = vec(0 + w, 0 + h, 0)
                 p2 = vec(0 + w, TF + h, 0)
                 p3 = vec(XA1 - R + w, TF + h, 0)
@@ -811,7 +835,7 @@ class Profile:
 
                 wire1 = Part.Wire([L1, L2, A1, L3, A2, L4, L5, L6, L7, L8, A3, L9, A4, L10, L11, L12])
 
-            if obj.MakeFillet == True and obj.Family == "IPN":  # IPN avec arrondis
+            if obj.MakeFillet == True and shape_of(obj.Family) == "IPN":  # IPN avec arrondis
                 angarc = FLANGE_ANGLES["IPN"]
                 angrad = math.pi * angarc / 180
                 sina = math.sin(angrad)
@@ -967,13 +991,13 @@ class Profile:
 
             p = Part.Face(wire1)
 
-        if obj.Family == "Round Bar":
+        if shape_of(obj.Family) == "Round Bar":
             c = vec(H / 2 + h, H / 2 + h, 0)
             A1 = Part.makeCircle(H / 2, c, d, 0, 360)
             wire1 = Part.Wire([A1])
             p = Part.Face(wire1)
 
-        if obj.Family == "Pipe":
+        if shape_of(obj.Family) == "Pipe":
             c = vec(H / 2 + h, H / 2 + h, 0)
             A1 = Part.makeCircle(H / 2, c, d, 0, 360)
             A2 = Part.makeCircle((H / 2) - TW, c, d, 0, 360)
@@ -983,7 +1007,7 @@ class Profile:
             p2 = Part.Face(wire2)
             p = p1.cut(p2)
 
-        if obj.Family == "Custom Profile":
+        if shape_of(obj.Family) == "Custom Profile":
             custom_prof = obj.CustomProfile
             if isinstance(custom_prof.Shape, Part.Wire):
                 p = Part.Face(custom_prof.Shape)
@@ -994,7 +1018,7 @@ class Profile:
 
             W, H = p.BoundBox.XLength, p.BoundBox.YLength
 
-        if obj.Family == "V-Slot":
+        if shape_of(obj.Family) == "V-Slot":
             if H == 20.0 and W == 20.0:
                 p = vslot20x20()
             elif H == 20.0 and W == 40.0:
@@ -1006,31 +1030,31 @@ class Profile:
             else:
                 raise ValueError("Unknown V-Slot H/W")
 
-        if obj.Family == "T-Slot":
+        if shape_of(obj.Family) == "T-Slot":
             if H == 20.0 and W == 20.0:
                 p = tslot20x20()
             else:
                 raise ValueError("Unknown T-Slot H/W")
 
-        if obj.Family == "T-Slot 3-Slots":
+        if shape_of(obj.Family) == "T-Slot 3-Slots":
             if H == 20.0 and W == 20.0:
                 p = tslot20x20_three_slot()
             else:
                 raise ValueError("Unknown T-Slot 3-Slots H/W")
 
-        if obj.Family == "T-Slot 2-Slots":
+        if shape_of(obj.Family) == "T-Slot 2-Slots":
             if H == 20.0 and W == 20.0:
                 p = tslot20x20_two_slot()
             else:
                 raise ValueError("Unknown T-Slot 2-Slots H/W")
 
-        if obj.Family == "T-Slot 2-Slots Opp":
+        if shape_of(obj.Family) == "T-Slot 2-Slots Opp":
             if H == 20.0 and W == 20.0:
                 p = tslot20x20_two_slot_opp()
             else:
                 raise ValueError("Unknown T-Slot 2-Slots Opp H/W")
 
-        if obj.Family == "T-Slot 1-Slot":
+        if shape_of(obj.Family) == "T-Slot 1-Slot":
             if H == 20.0 and W == 20.0:
                 p = tslot20x20_one_slot()
             else:
@@ -1098,7 +1122,7 @@ class Profile:
         obj.recompute()
 
     def _update_structure_data(self, obj):
-        if obj.Family == "Custom Profile":
+        if shape_of(obj.Family) == "Custom Profile":
             obj.ProfileWidth = obj.CustomProfile.Shape.BoundBox.XLength
             obj.ProfileHeight = obj.CustomProfile.Shape.BoundBox.YLength
 
@@ -1174,7 +1198,7 @@ class Profile:
                 obj.setEditorMode("Price", 1)
 
             # double the thickness if pipe
-            if obj.Family == "Pipe":
+            if shape_of(obj.Family) == "Pipe":
                 obj.Thickness = 2 * obj.Thickness
 
             obj.addProperty("App::PropertyBool", "Cutout", "Structure", "Has Cutout").Cutout = False

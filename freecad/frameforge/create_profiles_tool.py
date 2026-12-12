@@ -264,12 +264,16 @@ class BaseProfileTaskPanel(ABC):
         material = str(self.form_proxy.combo_material.currentText())
         family = str(self.form_proxy.combo_family.currentText())
 
-        img_name = family.replace(" ", "_")
+        # A family drawn with another family's geometry ("shape" in its table, e.g. UB -> IPE) shows that
+        # family's picture from the "image_material" folder.
+        fam = self.profiles.get(material, {}).get(family, {})
+        img_name = fam.get("shape", family).replace(" ", "_")
         if self.form_proxy.cb_make_fillet.isChecked():
             img_name += "_Fillet"
         img_name += ".png"
+        img_material = fam.get("image_material", material)
 
-        self.form_proxy.label_image.setPixmap(QtGui.QPixmap(os.path.join(PROFILEIMAGES_PATH, material, img_name)))
+        self.form_proxy.label_image.setPixmap(QtGui.QPixmap(os.path.join(PROFILEIMAGES_PATH, img_material, img_name)))
 
     def update_profile(self, profile):
         profile.Proxy.set_properties(
@@ -285,13 +289,20 @@ class BaseProfileTaskPanel(ABC):
             self.form_proxy.sb_unitprice.value(),
             self.form_proxy.cb_make_fillet.isChecked(),  # and self.form_proxy.family.currentText() not in ["Flat Sections", "Square", "Round Bar"],
             *self.get_anchor(),
-            self.form_proxy.combo_material.currentText(),
+            self.profile_material(),
             self.form_proxy.combo_family.currentText(),
             self.form_proxy.combo_size.currentText(),
             init_mirror_h=self.form_proxy.cb_mirror_h.isChecked(),
             init_mirror_v=self.form_proxy.cb_mirror_v.isChecked(),
             init_rotation=self.get_rotation(),
         )
+
+    def profile_material(self):
+        """The profile's Material: the family's "material" in its table (e.g. "AS/NZS 1163 C350L0") when it
+        gives one, else the table's name as before."""
+        material = str(self.form_proxy.combo_material.currentText())
+        family = str(self.form_proxy.combo_family.currentText())
+        return self.profiles.get(material, {}).get(family, {}).get("material", material)
 
     @abstractmethod
     def proceed(self):
@@ -514,7 +525,7 @@ class CreateProfileTaskPanel(BaseProfileTaskPanel):
             self.form_proxy.sb_unitprice.value(),
             self.form_proxy.cb_make_fillet.isChecked(),  # and self.form_proxy.family.currentText() not in ["Flat Sections", "Square", "Round Bar"],
             *self.get_anchor(),
-            self.form_proxy.combo_material.currentText(),
+            self.profile_material(),
             self.form_proxy.combo_family.currentText(),
             self.form_proxy.combo_size.currentText(),
             self.form_proxy.cb_combined_bevel.isChecked(),

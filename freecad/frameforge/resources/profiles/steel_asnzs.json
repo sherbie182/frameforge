@@ -1,0 +1,3535 @@
+{
+    "UB": {
+        "norm": "AS/NZS 3679.1",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 3679.1-300",
+        "shape": "IPE",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "150 UB 14.0": {
+                "Height": "150",
+                "Width": "75",
+                "Thickness": "5",
+                "Flange Thickness": "7",
+                "Radius1": "8",
+                "Weight": "14.00"
+            },
+            "150 UB 18.0": {
+                "Height": "155",
+                "Width": "75",
+                "Thickness": "6",
+                "Flange Thickness": "9.5",
+                "Radius1": "8",
+                "Weight": "18.00"
+            },
+            "180 UB 16.1": {
+                "Height": "173",
+                "Width": "90",
+                "Thickness": "4.5",
+                "Flange Thickness": "7",
+                "Radius1": "8.9",
+                "Weight": "16.10"
+            },
+            "180 UB 18.1": {
+                "Height": "175",
+                "Width": "90",
+                "Thickness": "5",
+                "Flange Thickness": "8",
+                "Radius1": "8.9",
+                "Weight": "18.10"
+            },
+            "180 UB 22.2": {
+                "Height": "179",
+                "Width": "90",
+                "Thickness": "6",
+                "Flange Thickness": "10",
+                "Radius1": "8.9",
+                "Weight": "22.20"
+            },
+            "200 UB 18.2": {
+                "Height": "198",
+                "Width": "99",
+                "Thickness": "4.5",
+                "Flange Thickness": "7",
+                "Radius1": "11",
+                "Weight": "18.20"
+            },
+            "200 UB 22.3": {
+                "Height": "202",
+                "Width": "133",
+                "Thickness": "5",
+                "Flange Thickness": "7",
+                "Radius1": "8.9",
+                "Weight": "22.30"
+            },
+            "200 UB 25.4": {
+                "Height": "203",
+                "Width": "133",
+                "Thickness": "5.8",
+                "Flange Thickness": "7.8",
+                "Radius1": "8.9",
+                "Weight": "25.40"
+            },
+            "200 UB 29.8": {
+                "Height": "207",
+                "Width": "134",
+                "Thickness": "6.3",
+                "Flange Thickness": "9.6",
+                "Radius1": "8.9",
+                "Weight": "29.80"
+            },
+            "250 UB 25.7": {
+                "Height": "248",
+                "Width": "124",
+                "Thickness": "5",
+                "Flange Thickness": "8",
+                "Radius1": "12",
+                "Weight": "25.70"
+            },
+            "250 UB 31.4": {
+                "Height": "252",
+                "Width": "146",
+                "Thickness": "6.1",
+                "Flange Thickness": "8.6",
+                "Radius1": "8.9",
+                "Weight": "31.40"
+            },
+            "250 UB 37.3": {
+                "Height": "256",
+                "Width": "146",
+                "Thickness": "6.4",
+                "Flange Thickness": "10.9",
+                "Radius1": "8.9",
+                "Weight": "37.30"
+            },
+            "310 UB 32.0": {
+                "Height": "298",
+                "Width": "149",
+                "Thickness": "5.5",
+                "Flange Thickness": "8",
+                "Radius1": "13",
+                "Weight": "32.00"
+            },
+            "310 UB 40.4": {
+                "Height": "304",
+                "Width": "165",
+                "Thickness": "6.1",
+                "Flange Thickness": "10.2",
+                "Radius1": "11.4",
+                "Weight": "40.40"
+            },
+            "310 UB 46.2": {
+                "Height": "307",
+                "Width": "166",
+                "Thickness": "6.7",
+                "Flange Thickness": "11.8",
+                "Radius1": "11.4",
+                "Weight": "46.20"
+            },
+            "360 UB 44.7": {
+                "Height": "352",
+                "Width": "171",
+                "Thickness": "6.9",
+                "Flange Thickness": "9.7",
+                "Radius1": "11.4",
+                "Weight": "44.70"
+            },
+            "360 UB 50.7": {
+                "Height": "356",
+                "Width": "171",
+                "Thickness": "7.3",
+                "Flange Thickness": "11.5",
+                "Radius1": "11.4",
+                "Weight": "50.70"
+            },
+            "360 UB 56.7": {
+                "Height": "359",
+                "Width": "172",
+                "Thickness": "8",
+                "Flange Thickness": "13",
+                "Radius1": "11.4",
+                "Weight": "56.70"
+            },
+            "410 UB 53.7": {
+                "Height": "403",
+                "Width": "178",
+                "Thickness": "7.6",
+                "Flange Thickness": "10.9",
+                "Radius1": "11.4",
+                "Weight": "53.70"
+            },
+            "410 UB 59.7": {
+                "Height": "406",
+                "Width": "178",
+                "Thickness": "7.8",
+                "Flange Thickness": "12.8",
+                "Radius1": "11.4",
+                "Weight": "59.70"
+            },
+            "460 UB 67.1": {
+                "Height": "454",
+                "Width": "190",
+                "Thickness": "8.5",
+                "Flange Thickness": "12.7",
+                "Radius1": "11.4",
+                "Weight": "67.10"
+            },
+            "460 UB 74.6": {
+                "Height": "457",
+                "Width": "190",
+                "Thickness": "9.1",
+                "Flange Thickness": "14.5",
+                "Radius1": "11.4",
+                "Weight": "74.60"
+            },
+            "460 UB 82.1": {
+                "Height": "460",
+                "Width": "191",
+                "Thickness": "9.9",
+                "Flange Thickness": "16",
+                "Radius1": "11.4",
+                "Weight": "82.10"
+            },
+            "530 UB 82.0": {
+                "Height": "528",
+                "Width": "209",
+                "Thickness": "9.6",
+                "Flange Thickness": "13.2",
+                "Radius1": "14",
+                "Weight": "82.00"
+            },
+            "530 UB 92.4": {
+                "Height": "533",
+                "Width": "209",
+                "Thickness": "10.2",
+                "Flange Thickness": "15.6",
+                "Radius1": "14",
+                "Weight": "92.40"
+            },
+            "610 UB 101": {
+                "Height": "602",
+                "Width": "228",
+                "Thickness": "10.6",
+                "Flange Thickness": "14.8",
+                "Radius1": "14",
+                "Weight": "101.00"
+            },
+            "610 UB 113": {
+                "Height": "607",
+                "Width": "228",
+                "Thickness": "11.2",
+                "Flange Thickness": "17.3",
+                "Radius1": "14",
+                "Weight": "113.00"
+            },
+            "610 UB 125": {
+                "Height": "612",
+                "Width": "229",
+                "Thickness": "11.9",
+                "Flange Thickness": "19.6",
+                "Radius1": "14",
+                "Weight": "125.00"
+            }
+        }
+    },
+    "UC": {
+        "norm": "AS/NZS 3679.1",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 3679.1-300",
+        "shape": "IPE",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "100 UC 14.8": {
+                "Height": "97",
+                "Width": "99",
+                "Thickness": "5",
+                "Flange Thickness": "7",
+                "Radius1": "10",
+                "Weight": "14.80"
+            },
+            "150 UC 23.4": {
+                "Height": "152",
+                "Width": "152",
+                "Thickness": "6.1",
+                "Flange Thickness": "6.8",
+                "Radius1": "8.9",
+                "Weight": "23.40"
+            },
+            "150 UC 30.0": {
+                "Height": "158",
+                "Width": "153",
+                "Thickness": "6.6",
+                "Flange Thickness": "9.4",
+                "Radius1": "8.9",
+                "Weight": "30.00"
+            },
+            "150 UC 37.2": {
+                "Height": "162",
+                "Width": "154",
+                "Thickness": "8.1",
+                "Flange Thickness": "11.5",
+                "Radius1": "8.9",
+                "Weight": "37.20"
+            },
+            "200 UC 46.2": {
+                "Height": "203",
+                "Width": "203",
+                "Thickness": "7.3",
+                "Flange Thickness": "11",
+                "Radius1": "11.4",
+                "Weight": "46.20"
+            },
+            "200 UC 52.2": {
+                "Height": "206",
+                "Width": "204",
+                "Thickness": "8",
+                "Flange Thickness": "12.5",
+                "Radius1": "11.4",
+                "Weight": "52.20"
+            },
+            "200 UC 59.5": {
+                "Height": "210",
+                "Width": "205",
+                "Thickness": "9.3",
+                "Flange Thickness": "14.2",
+                "Radius1": "11.4",
+                "Weight": "59.50"
+            },
+            "250 UC 72.9": {
+                "Height": "254",
+                "Width": "254",
+                "Thickness": "8.6",
+                "Flange Thickness": "14.2",
+                "Radius1": "14",
+                "Weight": "72.90"
+            },
+            "250 UC 89.5": {
+                "Height": "260",
+                "Width": "256",
+                "Thickness": "10.5",
+                "Flange Thickness": "17.3",
+                "Radius1": "14",
+                "Weight": "89.50"
+            },
+            "310 UC 96.8": {
+                "Height": "308",
+                "Width": "305",
+                "Thickness": "9.9",
+                "Flange Thickness": "15.4",
+                "Radius1": "16.5",
+                "Weight": "96.80"
+            },
+            "310 UC 118": {
+                "Height": "315",
+                "Width": "307",
+                "Thickness": "11.9",
+                "Flange Thickness": "18.7",
+                "Radius1": "16.5",
+                "Weight": "118.00"
+            },
+            "310 UC 137": {
+                "Height": "321",
+                "Width": "309",
+                "Thickness": "13.8",
+                "Flange Thickness": "21.7",
+                "Radius1": "16.5",
+                "Weight": "137.00"
+            },
+            "310 UC 158": {
+                "Height": "327",
+                "Width": "311",
+                "Thickness": "15.7",
+                "Flange Thickness": "25",
+                "Radius1": "16.5",
+                "Weight": "158.00"
+            }
+        }
+    },
+    "PFC": {
+        "norm": "AS/NZS 3679.1",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 3679.1-300",
+        "shape": "UPE",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "75 PFC": {
+                "Width": "75",
+                "Height": "40",
+                "Thickness": "3.8",
+                "Flange Thickness": "6.1",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "5.92"
+            },
+            "100 PFC": {
+                "Width": "100",
+                "Height": "50",
+                "Thickness": "4.2",
+                "Flange Thickness": "6.7",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "8.32"
+            },
+            "125 PFC": {
+                "Width": "125",
+                "Height": "65",
+                "Thickness": "4.7",
+                "Flange Thickness": "7.5",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "11.93"
+            },
+            "150 PFC": {
+                "Width": "150",
+                "Height": "75",
+                "Thickness": "6",
+                "Flange Thickness": "9.5",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "17.66"
+            },
+            "180 PFC": {
+                "Width": "180",
+                "Height": "75",
+                "Thickness": "6",
+                "Flange Thickness": "11",
+                "Radius1": "12",
+                "Radius2": "0",
+                "Weight": "20.88"
+            },
+            "200 PFC": {
+                "Width": "200",
+                "Height": "75",
+                "Thickness": "6",
+                "Flange Thickness": "12",
+                "Radius1": "12",
+                "Radius2": "0",
+                "Weight": "22.92"
+            },
+            "230 PFC": {
+                "Width": "230",
+                "Height": "75",
+                "Thickness": "6.5",
+                "Flange Thickness": "12",
+                "Radius1": "12",
+                "Radius2": "0",
+                "Weight": "25.12"
+            },
+            "250 PFC": {
+                "Width": "250",
+                "Height": "90",
+                "Thickness": "8",
+                "Flange Thickness": "15",
+                "Radius1": "12",
+                "Radius2": "0",
+                "Weight": "35.48"
+            },
+            "300 PFC": {
+                "Width": "300",
+                "Height": "90",
+                "Thickness": "8",
+                "Flange Thickness": "16",
+                "Radius1": "14",
+                "Radius2": "0",
+                "Weight": "40.11"
+            },
+            "380 PFC": {
+                "Width": "380",
+                "Height": "100",
+                "Thickness": "10",
+                "Flange Thickness": "17.5",
+                "Radius1": "14",
+                "Radius2": "0",
+                "Weight": "55.19"
+            }
+        }
+    },
+    "EA": {
+        "norm": "AS/NZS 3679.1",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 3679.1-300",
+        "shape": "Equal Leg Angles",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "25x25x3 EA": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "3",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "1.12"
+            },
+            "25x25x5 EA": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "4.6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "1.65"
+            },
+            "25x25x6 EA": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "2.09"
+            },
+            "30x30x3 EA": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "3",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "1.36"
+            },
+            "30x30x5 EA": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "4.6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "2.01"
+            },
+            "30x30x6 EA": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "2.56"
+            },
+            "40x40x3 EA": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "3",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "1.83"
+            },
+            "40x40x5 EA": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "4.6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "2.73"
+            },
+            "40x40x6 EA": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "3.50"
+            },
+            "45x45x3 EA": {
+                "Height": "45",
+                "Width": "45",
+                "Thickness": "3",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "2.06"
+            },
+            "45x45x5 EA": {
+                "Height": "45",
+                "Width": "45",
+                "Thickness": "4.6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "3.09"
+            },
+            "45x45x6 EA": {
+                "Height": "45",
+                "Width": "45",
+                "Thickness": "6",
+                "Radius1": "5",
+                "Radius2": "0",
+                "Weight": "3.97"
+            },
+            "50x50x3 EA": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "2.32"
+            },
+            "50x50x5 EA": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "4.6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "3.48"
+            },
+            "50x50x6 EA": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "4.46"
+            },
+            "50x50x8 EA": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "7.8",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "5.68"
+            },
+            "55x55x5 EA": {
+                "Height": "55",
+                "Width": "55",
+                "Thickness": "4.6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "3.84"
+            },
+            "55x55x6 EA": {
+                "Height": "55",
+                "Width": "55",
+                "Thickness": "6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "4.93"
+            },
+            "65x65x5 EA": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "4.6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "4.56"
+            },
+            "65x65x6 EA": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "5.87"
+            },
+            "65x65x8 EA": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "7.8",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "7.51"
+            },
+            "65x65x10 EA": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "9.5",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "9.03"
+            },
+            "75x75x5 EA": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "4.6",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "5.28"
+            },
+            "75x75x6 EA": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "6.81"
+            },
+            "75x75x8 EA": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "7.8",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "8.71"
+            },
+            "75x75x10 EA": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "9.5",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "10.52"
+            },
+            "90x90x6 EA": {
+                "Height": "90",
+                "Width": "90",
+                "Thickness": "6",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "8.24"
+            },
+            "90x90x8 EA": {
+                "Height": "90",
+                "Width": "90",
+                "Thickness": "7.8",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "10.60"
+            },
+            "90x90x10 EA": {
+                "Height": "90",
+                "Width": "90",
+                "Thickness": "9.5",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "12.72"
+            },
+            "100x100x6 EA": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "9.18"
+            },
+            "100x100x8 EA": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "7.8",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "11.77"
+            },
+            "100x100x10 EA": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "9.5",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "14.21"
+            },
+            "100x100x12 EA": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "12",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "17.74"
+            },
+            "125x125x8 EA": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "7.8",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "14.91"
+            },
+            "125x125x10 EA": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "9.5",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "18.05"
+            },
+            "125x125x12 EA": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "12",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "22.53"
+            },
+            "125x125x16 EA": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "15.8",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "29.12"
+            },
+            "150x150x10 EA": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "9.5",
+                "Radius1": "13",
+                "Radius2": "0",
+                "Weight": "21.90"
+            },
+            "150x150x12 EA": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "12",
+                "Radius1": "13",
+                "Radius2": "0",
+                "Weight": "27.32"
+            },
+            "150x150x16 EA": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "15.8",
+                "Radius1": "13",
+                "Radius2": "0",
+                "Weight": "35.48"
+            },
+            "150x150x19 EA": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "19",
+                "Radius1": "13",
+                "Radius2": "0",
+                "Weight": "42.08"
+            },
+            "200x200x13 EA": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "13",
+                "Radius1": "18",
+                "Radius2": "0",
+                "Weight": "39.96"
+            },
+            "200x200x16 EA": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "16",
+                "Radius1": "18",
+                "Radius2": "0",
+                "Weight": "48.67"
+            },
+            "200x200x18 EA": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "18",
+                "Radius1": "18",
+                "Radius2": "0",
+                "Weight": "54.40"
+            },
+            "200x200x20 EA": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "20",
+                "Radius1": "18",
+                "Radius2": "0",
+                "Weight": "60.13"
+            },
+            "200x200x26 EA": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "26",
+                "Radius1": "18",
+                "Radius2": "0",
+                "Weight": "76.77"
+            }
+        }
+    },
+    "UA": {
+        "norm": "AS/NZS 3679.1",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 3679.1-300",
+        "shape": "Unequal Leg Angles",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "65x50x5 UA": {
+                "Height": "65",
+                "Width": "50",
+                "Thickness": "4.6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "4.02"
+            },
+            "65x50x6 UA": {
+                "Height": "65",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "5.17"
+            },
+            "65x50x8 UA": {
+                "Height": "65",
+                "Width": "50",
+                "Thickness": "7.8",
+                "Radius1": "6",
+                "Radius2": "0",
+                "Weight": "6.59"
+            },
+            "75x50x5 UA": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "4.6",
+                "Radius1": "7",
+                "Radius2": "0",
+                "Weight": "4.40"
+            },
+            "75x50x6 UA": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "7",
+                "Radius2": "0",
+                "Weight": "5.66"
+            },
+            "75x50x8 UA": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "7.8",
+                "Radius1": "7",
+                "Radius2": "0",
+                "Weight": "7.23"
+            },
+            "100x75x6 UA": {
+                "Height": "100",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "8.01"
+            },
+            "100x75x8 UA": {
+                "Height": "100",
+                "Width": "75",
+                "Thickness": "7.8",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "10.28"
+            },
+            "100x75x10 UA": {
+                "Height": "100",
+                "Width": "75",
+                "Thickness": "9.5",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "12.40"
+            },
+            "125x75x6 UA": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "9.18"
+            },
+            "125x75x8 UA": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "7.8",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "11.77"
+            },
+            "125x75x10 UA": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "9.5",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "14.21"
+            },
+            "125x75x12 UA": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "12",
+                "Radius1": "8",
+                "Radius2": "0",
+                "Weight": "17.74"
+            },
+            "150x90x8 UA": {
+                "Height": "150",
+                "Width": "90",
+                "Thickness": "7.8",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "14.29"
+            },
+            "150x90x10 UA": {
+                "Height": "150",
+                "Width": "90",
+                "Thickness": "9.5",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "17.27"
+            },
+            "150x90x12 UA": {
+                "Height": "150",
+                "Width": "90",
+                "Thickness": "12",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "21.59"
+            },
+            "150x90x16 UA": {
+                "Height": "150",
+                "Width": "90",
+                "Thickness": "15.8",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "27.87"
+            },
+            "150x100x10 UA": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "9.5",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "18.05"
+            },
+            "150x100x12 UA": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "12",
+                "Radius1": "10",
+                "Radius2": "0",
+                "Weight": "22.53"
+            }
+        }
+    },
+    "SHS C350L0": {
+        "norm": "AS/NZS 1163",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 1163 C350L0",
+        "shape": "Square Hollow",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections); Orrcon catalogue SHS C350L0 sizes",
+        "sizes": {
+            "20x20x1.6 SHS": {
+                "Height": "20",
+                "Width": "20",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "0.87"
+            },
+            "25x25x1.6 SHS": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.12"
+            },
+            "25x25x2.0 SHS": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "1.36"
+            },
+            "25x25x2.5 SHS": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "1.64"
+            },
+            "25x25x3.0 SHS": {
+                "Height": "25",
+                "Width": "25",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "1.89"
+            },
+            "30x30x1.6 SHS": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.38"
+            },
+            "30x30x2.0 SHS": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "1.68"
+            },
+            "30x30x2.5 SHS": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.03"
+            },
+            "30x30x3.0 SHS": {
+                "Height": "30",
+                "Width": "30",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "2.36"
+            },
+            "31.8x31.8x1.6 SHS": {
+                "Height": "31.8",
+                "Width": "31.8",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.47"
+            },
+            "31.8x31.8x2.0 SHS": {
+                "Height": "31.8",
+                "Width": "31.8",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "1.79"
+            },
+            "31.8x31.8x2.5 SHS": {
+                "Height": "31.8",
+                "Width": "31.8",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.17"
+            },
+            "31.8x31.8x3.0 SHS": {
+                "Height": "31.8",
+                "Width": "31.8",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "2.53"
+            },
+            "35x35x1.6 SHS": {
+                "Height": "35",
+                "Width": "35",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.63"
+            },
+            "35x35x2.0 SHS": {
+                "Height": "35",
+                "Width": "35",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "1.99"
+            },
+            "35x35x2.5 SHS": {
+                "Height": "35",
+                "Width": "35",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.42"
+            },
+            "35x35x3.0 SHS": {
+                "Height": "35",
+                "Width": "35",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "2.83"
+            },
+            "40x40x1.6 SHS": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.88"
+            },
+            "40x40x2.0 SHS": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.31"
+            },
+            "40x40x2.5 SHS": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.82"
+            },
+            "40x40x3.0 SHS": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "3.30"
+            },
+            "40x40x4.0 SHS": {
+                "Height": "40",
+                "Width": "40",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "4.09"
+            },
+            "50x50x1.6 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "2.38"
+            },
+            "50x50x2.0 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.93"
+            },
+            "50x50x2.5 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "3.60"
+            },
+            "50x50x3.0 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "4.25"
+            },
+            "50x50x4.0 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "5.35"
+            },
+            "50x50x5.0 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "6.39"
+            },
+            "50x50x6.0 SHS": {
+                "Height": "50",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "7.32"
+            },
+            "51x51x4.0 SHS": {
+                "Height": "51",
+                "Width": "51",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "5.47"
+            },
+            "51x51x5.0 SHS": {
+                "Height": "51",
+                "Width": "51",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "6.55"
+            },
+            "65x65x1.6 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.13"
+            },
+            "65x65x2.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "3.88"
+            },
+            "65x65x2.5 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "4.78"
+            },
+            "65x65x3.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "5.66"
+            },
+            "65x65x4.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "7.23"
+            },
+            "65x65x5.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "8.75"
+            },
+            "65x65x6.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "10.15"
+            },
+            "75x75x1.6 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.64"
+            },
+            "75x75x2.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "4.50"
+            },
+            "75x75x2.5 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "5.56"
+            },
+            "75x75x3.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "6.60"
+            },
+            "75x75x3.5 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "7.53"
+            },
+            "75x75x4.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "8.49"
+            },
+            "75x75x5.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "10.32"
+            },
+            "75x75x6.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "12.03"
+            },
+            "89x89x2.0 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "5.38"
+            },
+            "89x89x2.5 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "6.66"
+            },
+            "89x89x3.5 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "9.07"
+            },
+            "89x89x5.0 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "12.51"
+            },
+            "89x89x6.0 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "14.67"
+            },
+            "100x100x2.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "6.07"
+            },
+            "100x100x2.5 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "7.53"
+            },
+            "100x100x3.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "8.96"
+            },
+            "100x100x4.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "11.63"
+            },
+            "100x100x5.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "14.24"
+            },
+            "100x100x6.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "16.74"
+            },
+            "100x100x9.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "23.55"
+            },
+            "125x125x4.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "14.80"
+            },
+            "125x125x5.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "18.17"
+            },
+            "125x125x6.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "21.45"
+            },
+            "125x125x9.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "30.61"
+            },
+            "150x150x5.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "22.06"
+            },
+            "150x150x6.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "26.14"
+            },
+            "150x150x9.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "37.68"
+            }
+        }
+    },
+    "SHS C450L0": {
+        "norm": "AS/NZS 1163",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 1163 C450L0",
+        "shape": "Square Hollow",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "65x65x1.6 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.13"
+            },
+            "65x65x2.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "3.88"
+            },
+            "65x65x2.5 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "4.78"
+            },
+            "65x65x3.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "5.66"
+            },
+            "65x65x4.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "7.23"
+            },
+            "65x65x5.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "8.71"
+            },
+            "65x65x6.0 SHS": {
+                "Height": "65",
+                "Width": "65",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "10.13"
+            },
+            "75x75x2.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "4.51"
+            },
+            "75x75x2.5 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "5.57"
+            },
+            "75x75x3.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "6.60"
+            },
+            "75x75x3.5 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "7.53"
+            },
+            "75x75x4.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "8.48"
+            },
+            "75x75x5.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "10.28"
+            },
+            "75x75x6.0 SHS": {
+                "Height": "75",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "12.01"
+            },
+            "89x89x2.0 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "5.39"
+            },
+            "89x89x3.5 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "9.03"
+            },
+            "89x89x5.0 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "12.48"
+            },
+            "89x89x6.0 SHS": {
+                "Height": "89",
+                "Width": "89",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "14.68"
+            },
+            "100x100x2.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "6.08"
+            },
+            "100x100x2.5 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "7.53"
+            },
+            "100x100x3.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "8.95"
+            },
+            "100x100x4.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "11.62"
+            },
+            "100x100x5.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "14.21"
+            },
+            "100x100x6.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "16.72"
+            },
+            "100x100x8.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "21.35"
+            },
+            "100x100x9.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "23.55"
+            },
+            "100x100x10.0 SHS": {
+                "Height": "100",
+                "Width": "100",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "25.59"
+            },
+            "125x125x4.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "14.76"
+            },
+            "125x125x5.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "18.13"
+            },
+            "125x125x6.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "21.43"
+            },
+            "125x125x8.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "27.63"
+            },
+            "125x125x9.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "30.61"
+            },
+            "125x125x10.0 SHS": {
+                "Height": "125",
+                "Width": "125",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "33.44"
+            },
+            "150x150x5.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "22.06"
+            },
+            "150x150x6.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "26.14"
+            },
+            "150x150x8.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "33.91"
+            },
+            "150x150x9.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "37.68"
+            },
+            "150x150x10.0 SHS": {
+                "Height": "150",
+                "Width": "150",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "41.29"
+            },
+            "200x200x5.0 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "29.91"
+            },
+            "200x200x6.0 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "35.56"
+            },
+            "200x200x8.0 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "46.47"
+            },
+            "200x200x9.0 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "51.81"
+            },
+            "200x200x10.0 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "56.99"
+            },
+            "200x200x12.5 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "69.39"
+            },
+            "200x200x16.0 SHS": {
+                "Height": "200",
+                "Width": "200",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "85.56"
+            },
+            "250x250x6.0 SHS": {
+                "Height": "250",
+                "Width": "250",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "44.98"
+            },
+            "250x250x8.0 SHS": {
+                "Height": "250",
+                "Width": "250",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "59.03"
+            },
+            "250x250x9.0 SHS": {
+                "Height": "250",
+                "Width": "250",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "65.94"
+            },
+            "250x250x10.0 SHS": {
+                "Height": "250",
+                "Width": "250",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "72.69"
+            },
+            "250x250x12.5 SHS": {
+                "Height": "250",
+                "Width": "250",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "88.70"
+            },
+            "250x250x16.0 SHS": {
+                "Height": "250",
+                "Width": "250",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "110.68"
+            },
+            "300x300x8.0 SHS": {
+                "Height": "300",
+                "Width": "300",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "71.59"
+            },
+            "300x300x10.0 SHS": {
+                "Height": "300",
+                "Width": "300",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "88.70"
+            },
+            "300x300x12.5 SHS": {
+                "Height": "300",
+                "Width": "300",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "108.33"
+            },
+            "300x300x16.0 SHS": {
+                "Height": "300",
+                "Width": "300",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "135.80"
+            },
+            "350x350x8.0 SHS": {
+                "Height": "350",
+                "Width": "350",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "83.99"
+            },
+            "350x350x10.0 SHS": {
+                "Height": "350",
+                "Width": "350",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "104.40"
+            },
+            "350x350x12.5 SHS": {
+                "Height": "350",
+                "Width": "350",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "127.95"
+            },
+            "350x350x16.0 SHS": {
+                "Height": "350",
+                "Width": "350",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "160.92"
+            },
+            "400x400x10.0 SHS": {
+                "Height": "400",
+                "Width": "400",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "120.10"
+            },
+            "400x400x12.5 SHS": {
+                "Height": "400",
+                "Width": "400",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "147.58"
+            },
+            "400x400x16.0 SHS": {
+                "Height": "400",
+                "Width": "400",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "186.04"
+            }
+        }
+    },
+    "RHS C350L0": {
+        "norm": "AS/NZS 1163",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 1163 C350L0",
+        "shape": "Rectangular Hollow",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "50x20x1.6 RHS": {
+                "Height": "50",
+                "Width": "20",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.62"
+            },
+            "50x20x2.0 RHS": {
+                "Height": "50",
+                "Width": "20",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "1.99"
+            },
+            "50x20x2.5 RHS": {
+                "Height": "50",
+                "Width": "20",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.43"
+            },
+            "50x20x3.0 RHS": {
+                "Height": "50",
+                "Width": "20",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "2.83"
+            },
+            "50x25x1.6 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.75"
+            },
+            "50x25x2.0 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.15"
+            },
+            "50x25x2.5 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.62"
+            },
+            "50x25x3.0 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "3.07"
+            },
+            "65x35x2.0 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.94"
+            },
+            "65x35x2.5 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "3.60"
+            },
+            "65x35x3.0 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "4.25"
+            },
+            "65x35x4.0 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "5.35"
+            },
+            "75x25x1.6 RHS": {
+                "Height": "75",
+                "Width": "25",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "2.38"
+            },
+            "75x25x2.0 RHS": {
+                "Height": "75",
+                "Width": "25",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.94"
+            },
+            "75x25x2.5 RHS": {
+                "Height": "75",
+                "Width": "25",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "3.60"
+            },
+            "75x50x1.6 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.01"
+            },
+            "75x50x2.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "3.72"
+            },
+            "75x50x2.5 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "4.58"
+            },
+            "75x50x3.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "5.42"
+            },
+            "75x50x4.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "6.92"
+            },
+            "75x50x5.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "8.32"
+            },
+            "75x50x6.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "9.66"
+            },
+            "100x50x1.6 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.63"
+            },
+            "100x50x2.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "4.51"
+            },
+            "100x50x2.5 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "5.57"
+            },
+            "100x50x3.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "6.60"
+            },
+            "100x50x3.5 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "7.53"
+            },
+            "100x50x4.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "8.48"
+            },
+            "100x50x5.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "10.28"
+            },
+            "100x50x6.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "12.01"
+            },
+            "102x76x3.5 RHS": {
+                "Height": "102",
+                "Width": "76",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "9.03"
+            },
+            "102x76x5.0 RHS": {
+                "Height": "102",
+                "Width": "76",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "12.48"
+            },
+            "102x76x6.0 RHS": {
+                "Height": "102",
+                "Width": "76",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "14.68"
+            },
+            "125x75x2.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "6.08"
+            },
+            "125x75x2.5 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "7.53"
+            },
+            "125x75x3.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "8.95"
+            },
+            "125x75x4.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "11.62"
+            },
+            "125x75x5.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "14.21"
+            },
+            "125x75x6.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "16.72"
+            },
+            "127x51x3.5 RHS": {
+                "Height": "127",
+                "Width": "51",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "9.03"
+            },
+            "127x51x5.0 RHS": {
+                "Height": "127",
+                "Width": "51",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "12.48"
+            },
+            "127x51x6.0 RHS": {
+                "Height": "127",
+                "Width": "51",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "14.68"
+            },
+            "150x50x2.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "6.08"
+            },
+            "150x50x2.5 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "7.53"
+            },
+            "150x50x3.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "8.95"
+            },
+            "150x50x4.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "11.62"
+            },
+            "150x50x5.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "14.21"
+            },
+            "150x50x6.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "16.72"
+            },
+            "150x100x4.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "14.76"
+            },
+            "150x100x5.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "18.13"
+            },
+            "150x100x6.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "21.43"
+            },
+            "150x100x9.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "30.61"
+            },
+            "200x100x4.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "17.90"
+            },
+            "200x100x5.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "22.06"
+            },
+            "200x100x6.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "26.14"
+            },
+            "200x100x9.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "37.68"
+            }
+        }
+    },
+    "RHS C450L0": {
+        "norm": "AS/NZS 1163",
+        "unit": "Metric Units",
+        "fillet": true,
+        "material": "AS/NZS 1163 C450L0",
+        "shape": "Rectangular Hollow",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "50x25x1.6 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "1.75"
+            },
+            "50x25x2.0 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.15"
+            },
+            "50x25x2.5 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "2.62"
+            },
+            "50x25x3.0 RHS": {
+                "Height": "50",
+                "Width": "25",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "3.07"
+            },
+            "65x35x2.0 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.94"
+            },
+            "65x35x2.5 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "3.60"
+            },
+            "65x35x3.0 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "4.25"
+            },
+            "65x35x4.0 RHS": {
+                "Height": "65",
+                "Width": "35",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "5.35"
+            },
+            "75x25x1.6 RHS": {
+                "Height": "75",
+                "Width": "25",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "2.38"
+            },
+            "75x25x2.0 RHS": {
+                "Height": "75",
+                "Width": "25",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "2.94"
+            },
+            "75x25x2.5 RHS": {
+                "Height": "75",
+                "Width": "25",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "3.60"
+            },
+            "75x50x1.6 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.01"
+            },
+            "75x50x2.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "3.72"
+            },
+            "75x50x2.5 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "4.58"
+            },
+            "75x50x3.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "5.42"
+            },
+            "75x50x4.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "6.92"
+            },
+            "75x50x5.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "8.32"
+            },
+            "75x50x6.0 RHS": {
+                "Height": "75",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "9.66"
+            },
+            "100x50x1.6 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "1.6",
+                "Radius1": "3.2",
+                "Radius2": "1.6",
+                "Weight": "3.63"
+            },
+            "100x50x2.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "4.51"
+            },
+            "100x50x2.5 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "5.57"
+            },
+            "100x50x3.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "6.60"
+            },
+            "100x50x3.5 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "7.53"
+            },
+            "100x50x4.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "8.48"
+            },
+            "100x50x5.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "10.28"
+            },
+            "100x50x6.0 RHS": {
+                "Height": "100",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "12.01"
+            },
+            "102x76x3.5 RHS": {
+                "Height": "102",
+                "Width": "76",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "9.03"
+            },
+            "102x76x5.0 RHS": {
+                "Height": "102",
+                "Width": "76",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "12.48"
+            },
+            "102x76x6.0 RHS": {
+                "Height": "102",
+                "Width": "76",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "14.68"
+            },
+            "125x75x2.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "6.08"
+            },
+            "125x75x2.5 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "7.53"
+            },
+            "125x75x3.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "8.95"
+            },
+            "125x75x4.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "11.62"
+            },
+            "125x75x5.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "14.21"
+            },
+            "125x75x6.0 RHS": {
+                "Height": "125",
+                "Width": "75",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "16.72"
+            },
+            "127x51x3.5 RHS": {
+                "Height": "127",
+                "Width": "51",
+                "Thickness": "3.5",
+                "Radius1": "8.75",
+                "Radius2": "5.25",
+                "Weight": "9.03"
+            },
+            "127x51x5.0 RHS": {
+                "Height": "127",
+                "Width": "51",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "12.48"
+            },
+            "127x51x6.0 RHS": {
+                "Height": "127",
+                "Width": "51",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "14.68"
+            },
+            "150x50x2.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "2",
+                "Radius1": "4",
+                "Radius2": "2",
+                "Weight": "6.08"
+            },
+            "150x50x2.5 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "2.5",
+                "Radius1": "5",
+                "Radius2": "2.5",
+                "Weight": "7.53"
+            },
+            "150x50x3.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "3",
+                "Radius1": "6",
+                "Radius2": "3",
+                "Weight": "8.95"
+            },
+            "150x50x4.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "11.62"
+            },
+            "150x50x5.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "14.21"
+            },
+            "150x50x6.0 RHS": {
+                "Height": "150",
+                "Width": "50",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "16.72"
+            },
+            "150x100x4.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "14.76"
+            },
+            "150x100x5.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "18.13"
+            },
+            "150x100x6.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "21.43"
+            },
+            "150x100x8.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "27.63"
+            },
+            "150x100x9.0 RHS": {
+                "Height": "150",
+                "Width": "100",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "30.61"
+            },
+            "152x76x5.0 RHS": {
+                "Height": "152",
+                "Width": "76",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "16.41"
+            },
+            "152x76x6.0 RHS": {
+                "Height": "152",
+                "Width": "76",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "19.39"
+            },
+            "200x100x4.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "4",
+                "Radius1": "10",
+                "Radius2": "6",
+                "Weight": "17.90"
+            },
+            "200x100x5.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "22.06"
+            },
+            "200x100x6.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "26.14"
+            },
+            "200x100x8.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "33.91"
+            },
+            "200x100x9.0 RHS": {
+                "Height": "200",
+                "Width": "100",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "37.68"
+            },
+            "250x150x5.0 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "5",
+                "Radius1": "12.5",
+                "Radius2": "7.5",
+                "Weight": "29.91"
+            },
+            "250x150x6.0 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "35.56"
+            },
+            "250x150x8.0 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "46.47"
+            },
+            "250x150x9.0 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "9",
+                "Radius1": "22.5",
+                "Radius2": "13.5",
+                "Weight": "51.81"
+            },
+            "250x150x10.0 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "56.99"
+            },
+            "250x150x12.5 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "69.39"
+            },
+            "250x150x16.0 RHS": {
+                "Height": "250",
+                "Width": "150",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "85.56"
+            },
+            "300x200x6.0 RHS": {
+                "Height": "300",
+                "Width": "200",
+                "Thickness": "6",
+                "Radius1": "15",
+                "Radius2": "9",
+                "Weight": "44.98"
+            },
+            "300x200x8.0 RHS": {
+                "Height": "300",
+                "Width": "200",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "59.03"
+            },
+            "300x200x10.0 RHS": {
+                "Height": "300",
+                "Width": "200",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "72.69"
+            },
+            "300x200x12.5 RHS": {
+                "Height": "300",
+                "Width": "200",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "88.70"
+            },
+            "300x200x16.0 RHS": {
+                "Height": "300",
+                "Width": "200",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "110.68"
+            },
+            "350x250x8.0 RHS": {
+                "Height": "350",
+                "Width": "250",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "71.59"
+            },
+            "350x250x10.0 RHS": {
+                "Height": "350",
+                "Width": "250",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "88.70"
+            },
+            "350x250x12.5 RHS": {
+                "Height": "350",
+                "Width": "250",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "108.33"
+            },
+            "350x250x16.0 RHS": {
+                "Height": "350",
+                "Width": "250",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "135.80"
+            },
+            "400x200x8.0 RHS": {
+                "Height": "400",
+                "Width": "200",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "71.59"
+            },
+            "400x200x10.0 RHS": {
+                "Height": "400",
+                "Width": "200",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "88.70"
+            },
+            "400x200x12.5 RHS": {
+                "Height": "400",
+                "Width": "200",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "108.33"
+            },
+            "400x200x16.0 RHS": {
+                "Height": "400",
+                "Width": "200",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "135.80"
+            },
+            "400x300x8.0 RHS": {
+                "Height": "400",
+                "Width": "300",
+                "Thickness": "8",
+                "Radius1": "20",
+                "Radius2": "12",
+                "Weight": "83.99"
+            },
+            "400x300x10.0 RHS": {
+                "Height": "400",
+                "Width": "300",
+                "Thickness": "10",
+                "Radius1": "25",
+                "Radius2": "15",
+                "Weight": "104.40"
+            },
+            "400x300x12.5 RHS": {
+                "Height": "400",
+                "Width": "300",
+                "Thickness": "12.5",
+                "Radius1": "31.25",
+                "Radius2": "18.75",
+                "Weight": "127.95"
+            },
+            "400x300x16.0 RHS": {
+                "Height": "400",
+                "Width": "300",
+                "Thickness": "16",
+                "Radius1": "40",
+                "Radius2": "24",
+                "Weight": "160.92"
+            }
+        }
+    },
+    "CHS C250L0": {
+        "norm": "AS/NZS 1163",
+        "unit": "Metric Units",
+        "fillet": false,
+        "material": "AS/NZS 1163 C250L0",
+        "shape": "Pipe",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "26.9x2.6 CHS": {
+                "Height": "26.9",
+                "Thickness": "2.6",
+                "Weight": "1.55"
+            },
+            "26.9x3.2 CHS": {
+                "Height": "26.9",
+                "Thickness": "3.2",
+                "Weight": "1.87"
+            },
+            "26.9x4.0 CHS": {
+                "Height": "26.9",
+                "Thickness": "4",
+                "Weight": "2.26"
+            },
+            "33.7x3.2 CHS": {
+                "Height": "33.7",
+                "Thickness": "3.2",
+                "Weight": "2.41"
+            },
+            "33.7x4.0 CHS": {
+                "Height": "33.7",
+                "Thickness": "4",
+                "Weight": "2.93"
+            },
+            "42.4x3.2 CHS": {
+                "Height": "42.4",
+                "Thickness": "3.2",
+                "Weight": "3.09"
+            },
+            "42.4x4.0 CHS": {
+                "Height": "42.4",
+                "Thickness": "4",
+                "Weight": "3.79"
+            },
+            "48.3x3.2 CHS": {
+                "Height": "48.3",
+                "Thickness": "3.2",
+                "Weight": "3.56"
+            },
+            "48.3x4.0 CHS": {
+                "Height": "48.3",
+                "Thickness": "4",
+                "Weight": "4.37"
+            },
+            "48.3x5.4 CHS": {
+                "Height": "48.3",
+                "Thickness": "5.4",
+                "Weight": "5.71"
+            },
+            "60.3x3.6 CHS": {
+                "Height": "60.3",
+                "Thickness": "3.6",
+                "Weight": "5.03"
+            },
+            "60.3x4.5 CHS": {
+                "Height": "60.3",
+                "Thickness": "4.5",
+                "Weight": "6.19"
+            },
+            "60.3x5.4 CHS": {
+                "Height": "60.3",
+                "Thickness": "5.4",
+                "Weight": "7.31"
+            },
+            "76.1x3.6 CHS": {
+                "Height": "76.1",
+                "Thickness": "3.6",
+                "Weight": "6.44"
+            },
+            "76.1x4.5 CHS": {
+                "Height": "76.1",
+                "Thickness": "4.5",
+                "Weight": "7.93"
+            },
+            "76.1x5.9 CHS": {
+                "Height": "76.1",
+                "Thickness": "5.9",
+                "Weight": "10.20"
+            },
+            "88.9x4.0 CHS": {
+                "Height": "88.9",
+                "Thickness": "4",
+                "Weight": "8.40"
+            },
+            "88.9x5.0 CHS": {
+                "Height": "88.9",
+                "Thickness": "5",
+                "Weight": "10.36"
+            },
+            "88.9x5.9 CHS": {
+                "Height": "88.9",
+                "Thickness": "5.9",
+                "Weight": "12.09"
+            },
+            "101.6x4.0 CHS": {
+                "Height": "101.6",
+                "Thickness": "4",
+                "Weight": "9.66"
+            },
+            "101.6x5.0 CHS": {
+                "Height": "101.6",
+                "Thickness": "5",
+                "Weight": "11.93"
+            },
+            "114.3x4.5 CHS": {
+                "Height": "114.3",
+                "Thickness": "4.5",
+                "Weight": "12.17"
+            },
+            "114.3x5.4 CHS": {
+                "Height": "114.3",
+                "Thickness": "5.4",
+                "Weight": "14.52"
+            },
+            "139.7x5.0 CHS": {
+                "Height": "139.7",
+                "Thickness": "5",
+                "Weight": "16.64"
+            },
+            "139.7x5.4 CHS": {
+                "Height": "139.7",
+                "Thickness": "5.4",
+                "Weight": "17.90"
+            },
+            "165.1x5.0 CHS": {
+                "Height": "165.1",
+                "Thickness": "5",
+                "Weight": "19.70"
+            },
+            "165.1x5.4 CHS": {
+                "Height": "165.1",
+                "Thickness": "5.4",
+                "Weight": "21.27"
+            }
+        }
+    },
+    "CHS C350L0": {
+        "norm": "AS/NZS 1163",
+        "unit": "Metric Units",
+        "fillet": false,
+        "material": "AS/NZS 1163 C350L0",
+        "shape": "Pipe",
+        "image_material": "Metal",
+        "source": "SPACE GASS 14.5 Aust300 library (Liberty Hot Rolled and Structural Steel Products 9th ed.; Austube Mills hollow sections)",
+        "sizes": {
+            "26.9x2.0 CHS": {
+                "Height": "26.9",
+                "Thickness": "2",
+                "Weight": "1.22"
+            },
+            "26.9x2.3 CHS": {
+                "Height": "26.9",
+                "Thickness": "2.3",
+                "Weight": "1.40"
+            },
+            "33.7x2.0 CHS": {
+                "Height": "33.7",
+                "Thickness": "2",
+                "Weight": "1.56"
+            },
+            "33.7x2.6 CHS": {
+                "Height": "33.7",
+                "Thickness": "2.6",
+                "Weight": "1.99"
+            },
+            "42.4x2.0 CHS": {
+                "Height": "42.4",
+                "Thickness": "2",
+                "Weight": "1.99"
+            },
+            "42.4x2.6 CHS": {
+                "Height": "42.4",
+                "Thickness": "2.6",
+                "Weight": "2.55"
+            },
+            "48.3x2.3 CHS": {
+                "Height": "48.3",
+                "Thickness": "2.3",
+                "Weight": "2.61"
+            },
+            "48.3x2.9 CHS": {
+                "Height": "48.3",
+                "Thickness": "2.9",
+                "Weight": "3.25"
+            },
+            "60.3x2.3 CHS": {
+                "Height": "60.3",
+                "Thickness": "2.3",
+                "Weight": "3.29"
+            },
+            "60.3x2.9 CHS": {
+                "Height": "60.3",
+                "Thickness": "2.9",
+                "Weight": "4.11"
+            },
+            "76.1x2.3 CHS": {
+                "Height": "76.1",
+                "Thickness": "2.3",
+                "Weight": "4.18"
+            },
+            "76.1x3.2 CHS": {
+                "Height": "76.1",
+                "Thickness": "3.2",
+                "Weight": "5.75"
+            },
+            "88.9x2.6 CHS": {
+                "Height": "88.9",
+                "Thickness": "2.6",
+                "Weight": "5.53"
+            },
+            "88.9x3.2 CHS": {
+                "Height": "88.9",
+                "Thickness": "3.2",
+                "Weight": "6.77"
+            },
+            "101.6x2.6 CHS": {
+                "Height": "101.6",
+                "Thickness": "2.6",
+                "Weight": "6.35"
+            },
+            "101.6x3.2 CHS": {
+                "Height": "101.6",
+                "Thickness": "3.2",
+                "Weight": "7.76"
+            },
+            "114.3x3.2 CHS": {
+                "Height": "114.3",
+                "Thickness": "3.2",
+                "Weight": "8.79"
+            },
+            "114.3x3.6 CHS": {
+                "Height": "114.3",
+                "Thickness": "3.6",
+                "Weight": "9.81"
+            },
+            "139.7x3.0 CHS": {
+                "Height": "139.7",
+                "Thickness": "3",
+                "Weight": "10.13"
+            },
+            "139.7x3.5 CHS": {
+                "Height": "139.7",
+                "Thickness": "3.5",
+                "Weight": "11.77"
+            },
+            "165x3.0 CHS": {
+                "Height": "165",
+                "Thickness": "3",
+                "Weight": "12.01"
+            },
+            "165.1x3.5 CHS": {
+                "Height": "165.1",
+                "Thickness": "3.5",
+                "Weight": "13.97"
+            },
+            "168.3x4.8 CHS": {
+                "Height": "168.3",
+                "Thickness": "4.8",
+                "Weight": "19.39"
+            },
+            "168.3x6.4 CHS": {
+                "Height": "168.3",
+                "Thickness": "6.4",
+                "Weight": "25.59"
+            },
+            "168.3x7.1 CHS": {
+                "Height": "168.3",
+                "Thickness": "7.1",
+                "Weight": "28.26"
+            },
+            "219.1x4.8 CHS": {
+                "Height": "219.1",
+                "Thickness": "4.8",
+                "Weight": "25.36"
+            },
+            "219.1x6.4 CHS": {
+                "Height": "219.1",
+                "Thickness": "6.4",
+                "Weight": "33.60"
+            },
+            "219.1x8.2 CHS": {
+                "Height": "219.1",
+                "Thickness": "8.2",
+                "Weight": "42.63"
+            },
+            "273.1x4.8 CHS": {
+                "Height": "273.1",
+                "Thickness": "4.8",
+                "Weight": "31.79"
+            },
+            "273.1x6.4 CHS": {
+                "Height": "273.1",
+                "Thickness": "6.4",
+                "Weight": "42.08"
+            },
+            "273.1x9.3 CHS": {
+                "Height": "273.1",
+                "Thickness": "9.3",
+                "Weight": "60.52"
+            },
+            "273.1x12.7 CHS": {
+                "Height": "273.1",
+                "Thickness": "12.7",
+                "Weight": "81.64"
+            },
+            "323.9x6.4 CHS": {
+                "Height": "323.9",
+                "Thickness": "6.4",
+                "Weight": "50.08"
+            },
+            "323.9x9.5 CHS": {
+                "Height": "323.9",
+                "Thickness": "9.5",
+                "Weight": "73.63"
+            },
+            "323.9x12.7 CHS": {
+                "Height": "323.9",
+                "Thickness": "12.7",
+                "Weight": "97.34"
+            },
+            "355.6x6.4 CHS": {
+                "Height": "355.6",
+                "Thickness": "6.4",
+                "Weight": "55.11"
+            },
+            "355.6x9.5 CHS": {
+                "Height": "355.6",
+                "Thickness": "9.5",
+                "Weight": "80.85"
+            },
+            "355.6x12.7 CHS": {
+                "Height": "355.6",
+                "Thickness": "12.7",
+                "Weight": "107.54"
+            },
+            "406.4x6.4 CHS": {
+                "Height": "406.4",
+                "Thickness": "6.4",
+                "Weight": "63.11"
+            },
+            "406.4x9.5 CHS": {
+                "Height": "406.4",
+                "Thickness": "9.5",
+                "Weight": "92.63"
+            },
+            "406.4x12.7 CHS": {
+                "Height": "406.4",
+                "Thickness": "12.7",
+                "Weight": "123.24"
+            },
+            "457x6.4 CHS": {
+                "Height": "457",
+                "Thickness": "6.4",
+                "Weight": "71.12"
+            },
+            "457x9.5 CHS": {
+                "Height": "457",
+                "Thickness": "9.5",
+                "Weight": "105.19"
+            },
+            "457x12.7 CHS": {
+                "Height": "457",
+                "Thickness": "12.7",
+                "Weight": "138.94"
+            },
+            "508x6.4 CHS": {
+                "Height": "508",
+                "Thickness": "6.4",
+                "Weight": "79.28"
+            },
+            "508x9.5 CHS": {
+                "Height": "508",
+                "Thickness": "9.5",
+                "Weight": "116.96"
+            },
+            "508x12.7 CHS": {
+                "Height": "508",
+                "Thickness": "12.7",
+                "Weight": "155.43"
+            }
+        }
+    }
+}

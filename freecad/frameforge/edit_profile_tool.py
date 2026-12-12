@@ -24,7 +24,17 @@ class EditProfileTaskPanel(BaseProfileTaskPanel):
 
         self.enable_signals(False)
 
-        self.form_proxy.combo_material.setCurrentText(self.profile.Material)
+        # A profile from a table whose family sets its own material (steel_asnzs.json: "AS/NZS 1163 C350L0")
+        # keeps that in Material, so find its table by family.
+        table = self.profile.Material
+        if table not in self.profiles:
+            table = next((t for t, fams in self.profiles.items() if self.profile.Family in fams), table)
+        self.form_proxy.combo_material.setCurrentText(table)
+        if table in self.profiles and self.profile.Family in self.profiles[table]:
+            self.form_proxy.combo_family.clear()
+            self.form_proxy.combo_family.addItems(list(self.profiles[table]))
+            self.form_proxy.combo_size.clear()
+            self.form_proxy.combo_size.addItems(list(self.profiles[table][self.profile.Family]["sizes"]))
         self.form_proxy.combo_family.setCurrentText(self.profile.Family)
         self.form_proxy.combo_size.setCurrentText(self.profile.SizeName)
 
