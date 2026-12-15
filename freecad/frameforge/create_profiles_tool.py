@@ -264,12 +264,14 @@ class BaseProfileTaskPanel(ABC):
         material = str(self.form_proxy.combo_material.currentText())
         family = str(self.form_proxy.combo_family.currentText())
 
-        img_name = family.replace(" ", "_")
+        img_name = self.get_shape().replace(" ", "_")
         if self.form_proxy.cb_make_fillet.isChecked():
             img_name += "_Fillet"
         img_name += ".png"
+        # a family drawn with another table's shape uses that table's picture
+        img_material = self.profiles[material][family].get("image_material", material)
 
-        self.form_proxy.label_image.setPixmap(QtGui.QPixmap(os.path.join(PROFILEIMAGES_PATH, material, img_name)))
+        self.form_proxy.label_image.setPixmap(QtGui.QPixmap(os.path.join(PROFILEIMAGES_PATH, img_material, img_name)))
 
     def update_profile(self, profile):
         profile.Proxy.set_properties(
@@ -291,7 +293,14 @@ class BaseProfileTaskPanel(ABC):
             init_mirror_h=self.form_proxy.cb_mirror_h.isChecked(),
             init_mirror_v=self.form_proxy.cb_mirror_v.isChecked(),
             init_rotation=self.get_rotation(),
+            init_shape=self.get_shape(),
         )
+
+    def get_shape(self):
+        """Return the family whose cross-section and picture the current family uses (itself by default)."""
+        material = str(self.form_proxy.combo_material.currentText())
+        family = str(self.form_proxy.combo_family.currentText())
+        return self.profiles[material][family].get("shape", family)
 
     @abstractmethod
     def proceed(self):
@@ -524,6 +533,7 @@ class CreateProfileTaskPanel(BaseProfileTaskPanel):
             init_rotation=self.get_rotation(),
             init_offset_a=init_offset,
             init_offset_b=init_offset,
+            init_shape=self.get_shape(),
         )
 
         # Create a ViewObject in current GUI
